@@ -1,0 +1,4 @@
+method,final_accuracy,final_balanced_accuracy,final_f1,final_auc,total_bits,total_ebits_proxy,total_full_count,total_prediction_only_count,total_residual_count,total_full_fallback_count,total_memory_reuse_count,total_impact_residual_count
+tuned_qfl,0.8026315789473685,0.8176937441643324,0.8132780082987552,0.9114534702769996,512000.0,0.0,1000,0,0,0,0,0
+predictive_residual_qfl,0.8026315789473685,0.8176937441643324,0.8132780082987552,0.9112978524743229,291456.0,0.0,260,3,737,0,0,0
+aggregation_impact_qfl,0.793859649122807,0.8106909430438842,0.8081632653061225,0.9113756613756614,254848.0,0.0,260,0,0,0,289,451

@@ -1,0 +1,69 @@
+{
+  "data_info": {
+    "feature_cols": [
+      "x1",
+      "x2",
+      "x3",
+      "x4"
+    ],
+    "n_train": 909,
+    "n_test": 228,
+    "target_distribution_train": {
+      "0": 500,
+      "1": 409
+    },
+    "target_distribution_test": {
+      "0": 126,
+      "1": 102
+    },
+    "client_sizes": {
+      "0": 177,
+      "1": 162,
+      "2": 201,
+      "3": 170,
+      "4": 199
+    },
+    "client_pos_rates": {
+      "0": 0.4915254237288136,
+      "1": 0.4012345679012346,
+      "2": 0.4626865671641791,
+      "3": 0.4411764705882353,
+      "4": 0.4472361809045226
+    }
+  },
+  "data_config": {
+    "train_csv": "NGSIM\\processed\\ngsim_encoded_train.csv",
+    "test_csv": "NGSIM\\processed\\ngsim_encoded_test.csv",
+    "target_col": "target",
+    "client_col": "client_id",
+    "feature_prefix": "x",
+    "n_qubits": 4,
+    "values_already_angles": false
+  },
+  "qnn_config": {
+    "n_qubits": 4,
+    "ansatz_layers": 2
+  },
+  "spsa_config": {
+    "local_iter": 12,
+    "learning_rate": 0.08,
+    "perturbation": 0.12,
+    "lr_decay": 0.0,
+    "pert_decay": 0.0,
+    "batch_size": 48,
+    "max_step_norm": 0.35
+  },
+  "predictive_config": {
+    "warmup_rounds": 2,
+    "ema_rho": 0.7,
+    "residual_small": 0.06,
+    "residual_large": 0.35,
+    "full_update_period": 4,
+    "prediction_shrink": 0.75,
+    "residual_topk_frac": 0.5
+  },
+  "federated_config": {
+    "rounds": 20,
+    "seed": 42
+  }
+}

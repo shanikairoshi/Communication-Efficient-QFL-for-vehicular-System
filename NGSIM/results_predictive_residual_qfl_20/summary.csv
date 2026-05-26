@@ -1,0 +1,3 @@
+method,final_accuracy,final_balanced_accuracy,final_f1,final_auc,total_bits,total_ebits_proxy,final_prediction_only_count,final_residual_count,final_full_fallback_count
+tuned_qfl,0.7368421052631579,0.7394957983193278,0.7222222222222222,0.8111577964519141,51200.0,0.0,0,0,0
+predictive_residual_qfl,0.7324561403508771,0.7355275443510738,0.7188940092165899,0.809134765017118,32512.0,0.0,0,0,0
